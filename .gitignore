@@ -1,0 +1,10 @@
+# GitHub mirror: only expose the public prompt and basic docs.
+.*
+*
+
+!.gitignore
+!README.md
+!LICENSE
+!src/
+src/*
+!src/prompt.md
